@@ -247,29 +247,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **PyTorch**: Deep learning framework
 - **PX4/ArduPilot**: Autopilot systems
 
-## 📞 Contact
-
-- **Project Lead**: ALFA-RT Development Team
-- **Email**: info@alfa-rt.com
-- **GitHub Issues**: [Report bugs](https://github.com/yourusername/alfa-rt/issues)
-- **Documentation**: [Read the docs](https://alfa-rt.readthedocs.io/)
-
----
-
-**ALFA-RT**: Preventing UAV mission failures through intelligent, real-time anomaly detection.
-
-## 🔬 Research & Citations
-
-If you use ALFA-RT in your research, please cite:
-
-```bibtex
-@software{alfa_rt_2024,
-  title={ALFA-RT: Real-Time Multi-Fault Detection with Adaptive Physics-Informed Deep Learning},
-  author={ALFA-RT Development Team},
-  year={2024},
-  url={https://github.com/yourusername/alfa-rt}
-}
-```
 
 ## 📊 Badges & Status
 
