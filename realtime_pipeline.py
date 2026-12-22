@@ -6,6 +6,8 @@ from collections import deque
 import logging
 import json
 from datetime import datetime
+
+import numpy as np
 from alfa_config import ALFAConfig
 from data_loader import ALFADatasetLoader
 from feature_engineering import PhysicsInformedFeatureExtractor
